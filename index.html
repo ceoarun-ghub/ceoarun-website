@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arun | The Mindset Marinator</title>
+  <meta name="description" content="Arun, The Mindset Marinator: mindset coach and youth mentor on a mission to bring a 1% mindset shift to 1 million young people.">
+  <link rel="canonical" href="https://www.ceoarun.com/">
+  <meta property="og:title" content="Arun | The Mindset Marinator">
+  <meta property="og:description" content="Mindset coaching and mentorship for youths. Mission: a 1% mindset shift for 1 million young people.">
+  <meta property="og:url" content="https://www.ceoarun.com/">
+  <style>
+    :root {
+      --bg: #0b1a3a;
+      --bg-soft: #122550;
+      --text: #f4efe6;
+      --muted: #a9b8d6;
+      --accent: #f2a83b;
+      --accent-ink: #1b1403;
+      --border: rgba(244, 239, 230, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 500px at 85% -10%, rgba(242,168,59,.16), transparent 60%),
+        radial-gradient(700px 500px at -10% 30%, rgba(70,120,220,.18), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+    /* Hero */
+    header.hero { padding: 72px 0 40px; }
+    .avatar-wrap {
+      width: 112px; height: 112px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      overflow: hidden;
+      background: var(--bg-soft);
+      display: grid; place-items: center;
+      margin-bottom: 28px;
+    }
+    .avatar-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .avatar-wrap .mono {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 3rem; color: var(--accent);
+    }
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .78rem;
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: clamp(2.3rem, 7vw, 3.4rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+    }
+    h1 em { font-style: italic; color: var(--accent); }
+    .lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 28px; max-width: 34em; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+    .shift {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.4rem, 4.5vw, 1.8rem);
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 18px;
+    }
+    .shift em { font-style: italic; color: var(--accent); }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .95rem;
+      transition: transform .15s, background .15s, border-color .15s;
+    }
+    .btn.primary { background: var(--accent); color: var(--accent-ink); }
+    .btn.ghost { border: 1px solid var(--border); }
+    .btn:hover, .btn:focus-visible { transform: translateY(-2px); outline: none; }
+    .btn.ghost:hover, .btn.ghost:focus-visible { border-color: var(--accent); }
+
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 36px 0 0;
+    }
+    .stat {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 14px;
+      text-align: center;
+    }
+    .stat b {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+    .stat span { font-size: .8rem; color: var(--muted); }
+
+    section { padding: 36px 0 8px; }
+    h2 {
+      font-size: .8rem;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    p { margin: 0 0 16px; }
+    .quote {
+      font-family: Georgia, serif;
+      font-size: 1.35rem;
+      line-height: 1.4;
+      border-left: 3px solid var(--accent);
+      padding-left: 18px;
+      margin: 24px 0;
+    }
+
+    /* Expertise */
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+    .chips li {
+      padding: 9px 16px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--bg-soft);
+      font-size: .92rem;
+    }
+
+    /* Links */
+    .links { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    .links a {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 16px 18px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      text-decoration: none;
+      transition: border-color .15s, transform .15s;
+    }
+    .links a:hover, .links a:focus-visible { border-color: var(--accent); transform: translateY(-2px); outline: none; }
+    .links strong { display: block; font-size: 1rem; }
+    .links small { color: var(--muted); font-size: .85rem; }
+    .links .arrow { color: var(--accent); font-size: 1.2rem; }
+    .links a.feature { border-color: rgba(242,168,59,.5); }
+
+    /* Gallery */
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .gallery figure {
+      margin: 0; position: relative; aspect-ratio: 1 / 1;
+      border-radius: 14px; overflow: hidden;
+      background: var(--bg-soft); border: 1px solid var(--border);
+      cursor: zoom-in;
+    }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+    .gallery figure:hover img { transform: scale(1.05); }
+    .gallery figure.empty { cursor: default; }
+    .gallery figure.empty img { display: none; }
+    .gallery figure.empty::after {
+      content: "Your photo here"; position: absolute; inset: 0;
+      display: grid; place-items: center; color: var(--muted); font-size: .85rem;
+    }
+    #lightbox {
+      position: fixed; inset: 0; z-index: 10;
+      background: rgba(5, 12, 30, .92);
+      display: none; align-items: center; justify-content: center;
+      padding: 20px; cursor: zoom-out;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
+
+    footer { padding: 48px 0 56px; color: var(--muted); font-size: .85rem; }
+
+    @media (max-width: 480px) {
+      header.hero { padding-top: 48px; }
+      .stat b { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="hero">
+      <div class="avatar-wrap">
+        <!-- Add your photo as photo.jpg in the same folder as this file. Until then, the "A" shows. -->
+        <img src="photo.jpg" alt="Photo of Arun" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <span class="mono" style="display:none">A</span>
+      </div>
+      <p class="eyebrow">Arun | The Mindset Marinator</p>
+      <h1>Hello, I'm Arun!</h1>
+      <p class="lead">Mindset coach and youth mentor helping young people to sculpt the life they want. I teach things which I've been practicing for more than 20+ years!</p>
+      <p class="shift">Let's bring in that <em>1% shift</em> in your mindset!</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.youtube.com/@ArunTheMindsetMarinator" target="_blank" rel="noopener">Watch on YouTube</a>
+        <a class="btn ghost" href="#connect">All my links</a>
+      </div>
+
+      <div class="stats" aria-label="Highlights">
+        <div class="stat"><b>20+ yrs</b><span>studying mind &amp; psychology</span></div>
+        <div class="stat"><b>20,000+</b><span>youths mentored</span></div>
+        <div class="stat"><b>1M</b><span>youths in 10 years</span></div>
+      </div>
+    </header>
+
+    <section id="philosophy">
+      <h2>My Favorite Philosophy:</h2>
+      <p class="quote">"If I will change, everything else will change!"</p>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I'm passionate about bringing a 1% mindset shift among youths. For more than 20 years I've studied the mind, mindset and psychology, and I share what I've learned so people can improve their mindset and sculpt the life they want.</p>
+      <p>In the past couple of years I've mentored close to 20,000 young people. Many have started applying the teachings and reaping the benefits, and reading their success stories is what fulfills me most.</p>
+      <p class="quote">My mission is: To reach 1 million youths in the next 10 years and help them to bring-in 1% shift in their Mindset!</p>
+      <p>I've got a long way to go, but the journey has already begun. I'm evolving as the <strong>MindsetMarinator</strong>, to marinate young minds and bring in that 1% paradigm shift in their mindset.</p>
+    </section>
+
+    <section id="expertise">
+      <h2>What I help with</h2>
+      <ul class="chips">
+        <li>Mindset coaching</li>
+        <li>Personal development</li>
+        <li>Career mentoring</li>
+        <li>Youth mentorship</li>
+        <li>Productivity coaching</li>
+        <li>Leadership coaching</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Photo gallery</h2>
+      <!-- Put your photos in a folder named "gallery" next to index.html and name them photo1.jpg, photo2.jpg, etc.
+           Change the alt text to describe each photo. Delete or copy a <figure> line to have fewer or more photos. -->
+      <div class="gallery">
+        <figure><img src="gallery/photo1.jpg" alt="Arun with MFET students" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo2.jpg" alt="Session to USA Teachers" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo3.jpg" alt="Workshop moment - MFET students" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo4.jpg" alt="Mentoring session - KNSS students" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo5.jpg" alt="Chief Guest Moment-Dr.MGR Univ" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo6.jpg" alt="1 Day workshop - DBV students" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo7.jpg" alt="Online Class - On Career guidance" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo8.jpg" alt="Leadership Session - SCC students, Bengalaru" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+        <figure><img src="gallery/photo9.jpg" alt="Belief System - VF students" loading="lazy" onerror="this.parentElement.classList.add('empty')"></figure>
+      </div>
+    </section>
+
+    <section id="connect">
+      <h2>Connect &amp; learn</h2>
+      <ul class="links">
+        <li>
+          <a href="https://mindsetmarinator.onepage.me/" target="_blank" rel="noopener">
+            <div><strong>My Brand - MindsetMarinator</strong><small>mindsetmarinator.onepage.me</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@ArunTheMindsetMarinator" target="_blank" rel="noopener">
+            <div><strong>YouTube</strong><small>@ArunTheMindsetMarinator</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/mindsetmarinator/" target="_blank" rel="noopener">
+            <div><strong>Instagram</strong><small>@mindsetmarinator</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/arun-a-9729834b/" target="_blank" rel="noopener">
+            <div><strong>LinkedIn</strong><small>Connect with me professionally</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a class="feature" href="https://drive.google.com/file/d/1xD8mUdPe2GbROPxt2rlP-fDTWzwEzHGE/view" target="_blank" rel="noopener">
+            <div><strong>Free e-book: Time Management</strong><small>Read my guide on making the most of your time</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:ceo.arun@outlook.com">
+            <div><strong>Email</strong><small>ceo.arun@outlook.com</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:ceo.arun@icloud.com">
+            <div><strong>Email (alternate)</strong><small>ceo.arun@icloud.com</small></div>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>&copy; <span id="year"></span> ArunTheMindsetMarinator - ceoarun.com</footer>
+  </div>
+
+  <div id="lightbox" role="dialog" aria-label="Enlarged photo"><img src="" alt=""></div>
+
+  <script>
+    // Gallery: click a photo to enlarge it, click again (or press Esc) to close
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = lb.querySelector("img");
+      document.querySelectorAll(".gallery figure").forEach(function (fig) {
+        var img = fig.querySelector("img");
+        if (img.complete && img.naturalWidth === 0) fig.classList.add("empty");
+        fig.addEventListener("click", function () {
+          if (fig.classList.contains("empty")) return;
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lb.classList.add("open");
+        });
+      });
+      lb.addEventListener("click", function () { lb.classList.remove("open"); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") lb.classList.remove("open");
+      });
+    })();
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
